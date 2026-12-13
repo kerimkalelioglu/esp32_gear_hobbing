@@ -1,0 +1,22 @@
+# Build output - firmware images are published on GitHub Releases, not committed
+build/
+firmware/
+*.bin
+*.elf
+*.map
+
+# Local leftovers that are not part of the project
+obsolete/
+
+# Cloud-sync conflict copies (they break the Arduino build)
+*(a copy from the computer*
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Local Claude Code settings
+.claude/settings.local.json
