@@ -13,13 +13,16 @@ spindle and the feed axis locked together electronically.
 ## Screenshots
 
 Taken from the controller over USB serial with [`tools/hmi.ps1`](tools/hmi.ps1): a module 0.5,
-30-tooth spur gear cut with a single-start hob.
+30-tooth spur gear cut with a single-start hob, and a module 0.5 single-start worm cut with a thread
+tool.
 
 | Main menu | Job summary |
 |---|---|
 | ![Main menu](docs/images/main_menu.png) | ![Summary: stock size, head angle, depth](docs/images/summary.png) |
 | **Summary, ready to start** | **Hobbing** |
 | ![Summary: X cut, Z range, speeds, time, START](docs/images/summary_start.png) | ![Running: B and C locked at 30:1 while Z feeds](docs/images/hobbing.png) |
+| **Worm summary** | **Worm passes** |
+| ![Worm summary: thread direction, stock size, lead angle](docs/images/worm_summary.png) | ![Worm summary: lead, depth per pass, passes, X targets](docs/images/worm_passes.png) |
 | **Tool library** | **Editing a tool** |
 | ![Tool library](docs/images/tools.png) | ![Editing the module of a hob](docs/images/tool_edit.png) |
 | **Jog / home** | **Settings** |
