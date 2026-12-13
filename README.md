@@ -8,7 +8,22 @@ You enter the tool and the gear (module, teeth, helix angle, face width…); the
 the geometry, checks that the job fits the machine, and runs the cut with the hob spindle, the work
 spindle and the feed axis locked together electronically.
 
-> **TODO:** photo of the machine, screenshots of the menus, short video of a cut
+> **TODO:** photo of the machine, short video of a cut
+
+## Screenshots
+
+Taken from the controller over USB serial with [`tools/hmi.ps1`](tools/hmi.ps1): a module 0.5,
+30-tooth spur gear cut with a single-start hob.
+
+| Main menu | Job summary |
+|---|---|
+| ![Main menu](docs/images/main_menu.png) | ![Summary: stock size, head angle, depth](docs/images/summary.png) |
+| **Summary, ready to start** | **Hobbing** |
+| ![Summary: X cut, Z range, speeds, time, START](docs/images/summary_start.png) | ![Running: B and C locked at 30:1 while Z feeds](docs/images/hobbing.png) |
+| **Tool library** | **Editing a tool** |
+| ![Tool library](docs/images/tools.png) | ![Editing the module of a hob](docs/images/tool_edit.png) |
+| **Jog / home** | **Settings** |
+| ![Jog and homing](docs/images/jog.png) | ![Machine settings](docs/images/settings.png) |
 
 ## Features
 
